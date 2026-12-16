@@ -1,0 +1,31 @@
+body{
+    text-align:center;
+    margin-top:0px;
+    color:cadetblue;
+}
+
+.hero{
+    padding: 30px;
+    background: url("images/galaxy.webp");
+    padding: 10px 0px 50px 0px;
+}
+
+.button{
+    color:cadetblue;
+    font-weight: 800;
+}
+
+.heading{
+    color:cadetblue;
+    margin: 70px auto 10px auto;
+    text-shadow: 5px 5px 4px black;
+    
+}
+
+.underline{
+    border-bottom: 3px solid white;
+}
+
+#main-logo{
+    width: 100px;
+}
