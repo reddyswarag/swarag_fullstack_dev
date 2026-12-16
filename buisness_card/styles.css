@@ -1,0 +1,13 @@
+body{
+    margin:20px;
+}
+
+.profile_pic{
+    display: block;
+    height: 150px;
+    width: auto;
+}
+
+.card{
+    border: dotted 2px blue;
+}
