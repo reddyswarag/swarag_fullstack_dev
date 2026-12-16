@@ -1,13 +1,30 @@
 body{
     margin:20px;
-}
-
-.profile_pic{
-    display: block;
-    height: 150px;
-    width: auto;
+    background-color:#222a68;
 }
 
 .card{
-    border: dotted 2px blue;
+    width:600px;
+    display:flex;
+    padding:20px;
+    justify-content: space-around;
+    margin: 40px auto 40px auto;
+    border-bottom: 9px solid#755fcf;
+    background-color: #ddebf8;
+    text-decoration: solid 3px #2b2839;
+}
+.profile_pic{
+    width: 150px;
+}
+
+.italic{
+    font-style: italic;
+}
+
+/* .border{
+    border: dotted 2px blueviolet;
+} */
+
+article{
+    text-align: center;
 }
