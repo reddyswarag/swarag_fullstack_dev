@@ -47,6 +47,7 @@ h1, h2, h4, h3, p{
 }
 
 .gift-img{
+    border:6px solid white;
     width:400px;
     height:400px;
     background-image:url("images/gift-cover.jpg"); 
@@ -54,3 +55,31 @@ h1, h2, h4, h3, p{
     margin: 9px auto 9px auto;
     background-size:cover;
 }
+
+#happy-gift:hover{
+    background-image: url("images/happy.gif");
+}
+
+#hot-gift:hover{
+    background-image: url("images/hot.gif");
+}
+
+#badass-gift:hover{
+    background-image: url("images/badass.gif");
+}
+
+#genius-gift:hover{
+    background-image: url("images/genius.gif");
+}
+
+#cheers-gift{
+    height: 200px;
+}
+#cheers-gift:hover{
+    background-image: url(cheers.gif);
+}
+
+
+
+
+
