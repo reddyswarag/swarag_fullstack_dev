@@ -3,14 +3,54 @@ body{
     font-family: "Happy Monkey", cursive;
     color: #ffffff;
     background-color: #a2d2ff;
+    display: flex;
+    flex-direction: column;
 }
 
 h1, h2, h4, h3, p{
     text-shadow: 1px 1px 2px black;
 }
 
-#bff_img{
+#bday-date{
+    background-color: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+
+#bday-age{
+    background-color: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 6px;
+    margin-bottom: 9px;
+}
+
+#bff-img{
     width:200px;
     border-radius: 50%;
     border: 5px solid #EFB0C9;
+    margin: 0px auto 0px auto;
+}
+
+#gift1{
+    margin-top:10px;
+}
+
+#header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.happy-text{
+    margin-top: 30px;
+}
+
+.gift-img{
+    width:400px;
+    height:400px;
+    background-image:url("images/gift-cover.jpg"); 
+    display:block;
+    margin: 9px auto 9px auto;
+    background-size:cover;
 }
