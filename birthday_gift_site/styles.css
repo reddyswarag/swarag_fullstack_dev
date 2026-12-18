@@ -1,0 +1,16 @@
+body{
+    text-align: center;
+    font-family: "Happy Monkey", cursive;
+    color: #ffffff;
+    background-color: #a2d2ff;
+}
+
+h1, h2, h4, h3, p{
+    text-shadow: 1px 1px 2px black;
+}
+
+#bff_img{
+    width:200px;
+    border-radius: 50%;
+    border: 5px solid #EFB0C9;
+}
