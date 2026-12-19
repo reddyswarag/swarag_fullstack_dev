@@ -8,7 +8,10 @@ let skills = [
     "CSS",
     "javascript"
 ]
+let aboutme = ["string", 25, true]
 
 function arrays(){
     console.log(skills.length)
+    // arrays in javascript can contain elements with multiple data types
+    console.log(aboutme)
 }
