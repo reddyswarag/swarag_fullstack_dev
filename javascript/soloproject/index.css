@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    background-color:#aec3b0;
+    color: white;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    
+    height:300px;
+    border: 5px solid #01161e;
+}
+
+.score-board{
+    border: 4px solid 01161e;
+    height: 80px;
+    background-color: black;
+    font-family: "Bitcount Grid Double", system-ui;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:"slnt" 0,"CRSV" 0.5,"ELSH" 0,"ELXP" 0;
+    text-align: center;
+    font-size: 60px;
+}
+
+.button{
+    background-color: #598392;
+    border: 0px solid white;
+}
+
+#reset-button{
+    background-color: #eff6e0;
+    color: black;
+    height: 40px;
+    margin-top: auto;
+    margin-bottom: auto;
+}

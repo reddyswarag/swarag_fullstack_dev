@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap" rel="stylesheet">
+
+    </head>
+    <body>
+        <div class="container">
+            <div id = "home">
+                <h3>HOME</h3>
+                <p class = "score-board" id = "home-score">0</p>
+                <div>
+                    <button class = "button" onclick="oneh()">+1</button>
+                    <button class = "button" onclick="twoh()">+2</button>
+                    <button class = "button" onclick="threeh()">+3</button>
+                </div>
+            </div>
+            <button id = "reset-button" onclick = "reset()">New Match</button>
+            <div id = "guest">
+                <h3>GUEST</h3>
+                <p class = "score-board" id = "guest-score">0</p>
+                <div>
+                    <button class = "button" onclick="oneg()">+1</button>
+                    <button class = "button" onclick="twog()">+2</button>
+                    <button class = "button" onclick="threeg()">+3</button>
+                </div>
+            </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
