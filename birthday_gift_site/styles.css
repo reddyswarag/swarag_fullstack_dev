@@ -3,6 +3,7 @@ body{
     font-family: "Happy Monkey", cursive;
     color: #ffffff;
     background-color: #a2d2ff;
+    background: linear-gradient(#a2d2ff, #EFB0C9);
     display: flex;
     flex-direction: column;
 }
@@ -76,10 +77,15 @@ h1, h2, h4, h3, p{
     height: 200px;
 }
 #cheers-gift:hover{
-    background-image: url(cheers.gif);
+    background-image: url("images/cheers.gif");
 }
 
+#footer{
+    width: 400px;
+    margin: 40px auto 20px auto;
+}
 
-
-
-
+a{
+    color:white;
+    font-style: italic;
+}
