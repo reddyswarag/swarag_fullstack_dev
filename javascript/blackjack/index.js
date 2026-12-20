@@ -3,7 +3,7 @@
 
 // using cards array
 let cards = []
-
+let gameFinished = false
 let sum = 0
 let hasBlackJack = false
 let isAlive = false
@@ -24,13 +24,15 @@ let playerEl = document.getElementById("player-el")
 playerEl.textContent += player.name +" - "+player.chips +"$"
 
 function startgame(){
-    let firstCard = getRandomCard()
-    let secondCard = getRandomCard()
-    cards.push(firstCard)
-    cards.push(secondCard)
-    sum = firstCard + secondCard
-    isAlive = true
-    rendergame()
+    if(isAlive===false && gameFinished === false){
+        let firstCard = getRandomCard()
+        let secondCard = getRandomCard()
+        cards.push(firstCard)
+        cards.push(secondCard)
+        sum = firstCard + secondCard
+        isAlive = true
+        rendergame()
+    }
 }
 
 function rendergame(){
@@ -47,11 +49,15 @@ function rendergame(){
     }else if(sum === 21){
         message = "youve got black jack"
         console.log(message)
-        hadBlackJack = true
+        hasBlackJack = true
+        isAlive= false
+        gameFinished = true
+
     }else{
         message = "youre out of the game"
         console.log(message)
         isAlive = false
+        gameFinished = true
     }
     messageEl.textContent = message
     
@@ -75,7 +81,7 @@ function getRandomCard(){
 
     let randomNumber = Math.random()
     randomNumber *= 13
-    randomNumber = Math.floor(randomNumber)
+    randomNumber = Math.floor(randomNumber)+1
     if(randomNumber > 10){
         return 10
     }else if(randomNumber === 1){
