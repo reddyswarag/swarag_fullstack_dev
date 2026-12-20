@@ -15,14 +15,21 @@ input{
     border: 1px solid #4f9341;
 }
 
+#flx{
+    display:flex;
+    flex-direction:row;
+    margin: auto;
+}
+
 button{
-    width: 200px;
+    width: 190px;
     padding: 10px;
     margin-top: 10px;
     background-color:#4f9341;
     border: none;
     color: white;
-    font-size: 15px;
+    font-size: 10px;
+    align-items:row;
 
 
 }

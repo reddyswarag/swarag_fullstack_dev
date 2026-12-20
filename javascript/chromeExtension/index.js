@@ -3,23 +3,56 @@ const inputEl = document.getElementById("input-el")
 const deleteEl = document.getElementById("delete-btn")
 let myLeads = []
 const ulEl = document.getElementById("ul-el")
-let copyEl = document.getElementById("save-btn")
 
 const leadsFromLocalStorage = JSON.parse(localStorage.getItem("myLeads"))
 
 if(leadsFromLocalStorage){
     myLeads = leadsFromLocalStorage
-    renderLeads()
+    renderLeads(myLeads)
 }
 
-copyEl.addEventListener("click",function(){
-    navigator.clipboard.writeText(localStorage.getItem("myLeads"))
+const tabBtn = document.getElementById("tab-btn")
+
+
+tabBtn.addEventListener("click",function(){
+    chrome.tabs.query({active:true, currentWindow: true}, function(tabs){
+        for(let i =0; i<myLeads.length;i+=1){
+            if(myLeads[i] === tabs[0].url){
+                return
+            }
+        }
+        myLeads.push(tabs[0].url)
+        localStorage.setItem("myLeads", JSON.stringify(myLeads))
+        renderLeads(myLeads)
+    })
 })
+
+
+let copyEl = document.getElementById("save-btn")
+
+
+function copyToClipBoard(){
+    let currLinks = JSON.parse(localStorage.getItem("myLeads"))
+    clipBoardStr = ""
+    for(let i =0; i<currLinks.length;i+=1){
+        if(i !== currLinks.length -1){
+            clipBoardStr += currLinks[i] + "\n"
+        }else{
+            clipBoardStr += currLinks[i]
+        }
+    }
+    return clipBoardStr
+}
+
+copyEl.addEventListener("click", function(){
+    navigator.clipboard.writeText(copyToClipBoard())
+})
+
 
 deleteEl.addEventListener("click",function(){
     localStorage.clear()
     myLeads = []
-    renderLeads()
+    renderLeads(myLeads)
     
 })
 
@@ -36,15 +69,15 @@ inputBtn.addEventListener("click", function(){
     myLeads.push(inputEl.value)
     inputEl.value = ""
     localStorage.setItem("myLeads", JSON.stringify(myLeads))
-    renderLeads()
+    renderLeads(myLeads)
 })
 
-function renderLeads(){
+function renderLeads(leads){
     let listItems = ""
-    for(let i = 0;i<myLeads.length; i++){
+    for(let i = 0;i<leads.length; i++){
         listItems += 
             `<li>
-                <a href="${myLeads[i]}" target = "_blank"> ${myLeads[i]} </a> 
+                <a href="${leads[i]}" target = "_blank"> ${leads[i]} </a> 
             </li>`
     }
     ulEl.innerHTML = listItems
