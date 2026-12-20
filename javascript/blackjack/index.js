@@ -1,29 +1,46 @@
-let firstCard = 8
-let secondCard = 9
+
 
 
 // using cards array
-let cards = [firstCard, secondCard]
+let cards = []
 
-let sum = firstCard + secondCard
+let sum = 0
 let hasBlackJack = false
-let isAlive = true
+let isAlive = false
 let message = ""
 let messageEl = document.getElementById("message-el")
 let sumEl = document.getElementById("sum-el")
 // let sumEl = document.querySelector("#sum-el") this canbe used to select body, p, classes, id's using selectors
 let cardsEl = document.getElementById("cards-el")
 
-let newCard = 5
+
+// player objects
+let player = {
+    name: "swarag",
+    chips: 185
+}
+
+let playerEl = document.getElementById("player-el")
+playerEl.textContent += player.name +" - "+player.chips +"$"
 
 function startgame(){
+    let firstCard = getRandomCard()
+    let secondCard = getRandomCard()
+    cards.push(firstCard)
+    cards.push(secondCard)
+    sum = firstCard + secondCard
+    isAlive = true
     rendergame()
 }
 
 function rendergame(){
     
     sumEl.textContent = "sum: " + sum
-    cardsEl.textContent ="cards: " + cards[0] +" " + cards[1]
+    cardsEl.textContent ="cards: " 
+
+    for(let i=0; i<cards.length; i++){
+        cardsEl.textContent += cards[i] + " "
+    }
     if(sum <= 20){
         message = "draw an other card?"
         console.log(message)
@@ -42,9 +59,28 @@ function rendergame(){
 }
 
 function newcard(){
-    console.log("drawing a new card from the deck")
-    sum = sum + newCard
-    cards.push(newCard)
-    console.log(cards)
-    rendergame()
+    if(isAlive ===true && hasBlackJack === false){
+        let newCard = getRandomCard()
+        console.log("drawing a new card from the deck")
+        sum = sum + newCard
+        cards.push(newCard)
+        console.log(cards)
+        rendergame()
+
+    }
+    
+}
+
+function getRandomCard(){
+
+    let randomNumber = Math.random()
+    randomNumber *= 13
+    randomNumber = Math.floor(randomNumber)
+    if(randomNumber > 10){
+        return 10
+    }else if(randomNumber === 1){
+        return 11
+    }else{
+        return randomNumber
+    }
 }
