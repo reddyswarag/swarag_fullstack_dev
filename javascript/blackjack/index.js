@@ -1,7 +1,10 @@
 let firstCard = 8
 let secondCard = 9
 
+
+// using cards array
 let cards = [firstCard, secondCard]
+
 let sum = firstCard + secondCard
 let hasBlackJack = false
 let isAlive = true
@@ -38,10 +41,10 @@ function rendergame(){
 
 }
 
-
-
 function newcard(){
     console.log("drawing a new card from the deck")
     sum = sum + newCard
+    cards.push(newCard)
+    console.log(cards)
     rendergame()
 }
