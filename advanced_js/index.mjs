@@ -57,10 +57,13 @@
 
 // setTimeOut
 
-function displayTrafficLight(light){
-    console.log(light)
-}
+// function displayTrafficLight(light){
+//     console.log(light)
+// }
 
-displayTrafficLight("red")
+// displayTrafficLight("red")
 
-setTimeout(displayTrafficLight, 3000, "green")
+// setTimeout(displayTrafficLight, 3000, "green")
+
+import clg_func from "./data.mjs"
+console.log(clg_func())
