@@ -40,11 +40,23 @@ if(!propertyArr){
             <h3>${placeholderArr.roomsM2.reduce((sum, curr)=> {return sum+curr},0)} m<sup>2</sup></h3>
         </div>
     </section> `
-
 }
+let htmlStr =propertyArr.map(currEl=>
+    `<section class="card">
+        <img src="./images/${currEl.image}">
+        <div class="card-right">
+            <h2>PROPERTY ${currEl.propertyLocation}</h2>
+            <h3>${currEl.priceGBP}</h3>
+            <p>${currEl.comment}</p>
+            <h3>${currEl.roomsM2.reduce((sum,curr)=>sum + curr,0)} m<sup>2</sup></h3>
+        </div>
+    </section> `
+
+).join('') 
+return htmlStr
 
 
 }
 
 /***** Modify 👇 by adding an argument to the function call ONLY. *****/
-document.getElementById('container').innerHTML = getPropertyHtml(placeholderArrOg)
+document.getElementById('container').innerHTML = getPropertyHtml(placeholderArrOg, propertyArrOg)
