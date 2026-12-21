@@ -41,16 +41,26 @@
 
 // object destructuring 
 
-const fav_film = {
-    name: "topgun maverick",
-    actor: "tom cruise",
-    genre: "action",
-    what_i_liked: "the character of hero"
+// const fav_film = {
+//     name: "topgun maverick",
+//     actor: "tom cruise",
+//     genre: "action",
+//     what_i_liked: "the character of hero"
+// }
+
+// let {name, actor, genre, what_i_liked} = fav_film
+
+// console.log(`my favourite film is ${name} where 
+//     the hero was ${actor} 
+//     and it was ${genre[0] === 'a'||'e'||'i'||'o'||'u' ? 'an': 'a'} ${genre} movie 
+//     and what i liked the most about the movie was ${what_i_liked}` )
+
+// setTimeOut
+
+function displayTrafficLight(light){
+    console.log(light)
 }
 
-let {name, actor, genre, what_i_liked} = fav_film
+displayTrafficLight("red")
 
-console.log(`my favourite film is ${name} where 
-    the hero was ${actor} 
-    and it was ${genre[0] === 'a'||'e'||'i'||'o'||'u' ? 'an': 'a'} ${genre} movie 
-    and what i liked the most about the movie was ${what_i_liked}` )
+setTimeout(displayTrafficLight, 3000, "green")
