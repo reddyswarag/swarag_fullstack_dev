@@ -111,7 +111,9 @@ console.log(swarag)
 // error msg: Cannot access 'tempVar' before initialization this means JS knows tempVar exists because it moved the declaration to the top
 // but it didnt move the initialization to the top
 
-console.log(tempVar)
 
 const tempVar = 100
+console.log(tempVar)
+
+
 
