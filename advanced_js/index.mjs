@@ -65,5 +65,11 @@
 
 // setTimeout(displayTrafficLight, 3000, "green")
 
-import clg_func from "./data.mjs"
-console.log(clg_func())
+// import clg_func from "./data.mjs"
+// console.log(clg_func())
+
+
+// understanding constructors - inbuilt and custom 
+
+const dateSnapshot = new Date()
+console.log(dateSnapshot.getFullYear().toString())
