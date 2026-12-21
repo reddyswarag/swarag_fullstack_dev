@@ -69,7 +69,49 @@
 // console.log(clg_func())
 
 
-// understanding constructors - inbuilt and custom 
+// understanding constructors - inbuilt(starts with uppercase first letter) and custom 
 
 const dateSnapshot = new Date()
 console.log(dateSnapshot.getFullYear().toString())
+
+
+// Error constructor
+
+function printName(username){
+    if(username){
+        console.log(username)
+    }else{
+        // console.log(new Error("username not provided"))
+        throw new Error("user name not provided")
+    }
+}
+
+printName("swarag")
+
+// creating a new object
+
+const swarag = {}
+
+swarag.name = "swarag"
+swarag.age = 23
+// preincrement
+// ++swarag.age
+
+// post increment
+console.log(swarag.age++)
+
+
+// numeric separator
+swarag.commits = 100_000
+console.log(swarag)
+
+// hoisting in javascript : variables and function declarations are moved up while initializations of variables are not moved up so calling
+// a variable thats initialized below the invocation wont work
+
+// error msg: Cannot access 'tempVar' before initialization this means JS knows tempVar exists because it moved the declaration to the top
+// but it didnt move the initialization to the top
+
+console.log(tempVar)
+
+const tempVar = 100
+
