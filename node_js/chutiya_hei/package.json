@@ -1,0 +1,20 @@
+{
+  "name": "package",
+  "version": "1.0.0",
+  "description": "learning node concepts and node js",
+  "keywords": [
+    "node",
+    "javascript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "none"
+  },
+  "license": "ISC",
+  "author": "swarag",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "console.log(check)"
+  }
+}
