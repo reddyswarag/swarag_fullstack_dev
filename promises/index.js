@@ -1,17 +1,13 @@
+// just a simple implementation of promise constructor 
+
 const promise = new Promise((resolve, reject)=>{
-    const success = Math.random() > 0.5
-    if(success){
-        resolve({"name":"swarag", "age":24})
+    const success = Math.random()>0.5
+    if(success === true){
+        resolve('promise successful and will be resolved')
     }else{
-        reject('operation failed')
+        reject('promise is rejected and this is not an endpoint error its a home made promise')
     }
 })
 
-
-try{
-    const response = await promise
-    console.log(response)
-}catch(err){
-    console.log(err)
-}
-
+const response = promise 
+console.log(response)

@@ -28,32 +28,41 @@
 // fetchImg()
 
 
-const link = 'https://apis.scrimba.com/jsonplaceholder/posts'
+// const link = 'https://apis.scrimba.com/jsonplaceholder/posts'
 
-async function waitFetch(link){
-    try{
-        const response = await fetch(link, {
-            method: "POST",
-            body: JSON.stringify({
-                title: "Holiday Nightmares",
-                body: "when I was kidnapped",
-                userId:188
-            }),
-            headers:{
-                'Content-Type':"application/json"
-            }
-        })
-        const data = await response.json()
-        if(response.ok === false){
-            throw new Error(" custom made error = something wrong with the endpoint")
-        }
-        console.log(data)
-    }catch(err){
-        console.log(err)
-        console.log('custom error')
-    }finally{
-        console.log('process completed successfully')
-    }
+// async function waitFetch(link){
+//     try{
+//         const response = await fetch(link, {
+//             method: "POST",
+//             body: JSON.stringify({
+//                 title: "Holiday Nightmares",
+//                 body: "when I was kidnapped",
+//                 userId:188
+//             }),
+//             headers:{
+//                 'Content-Type':"application/json"
+//             }
+//         })
+//         const data = await response.json()
+//         if(response.ok === false){
+//             throw new Error(" custom made error = something wrong with the endpoint")
+//         }
+//         console.log(data)
+//     }catch(err){
+//         console.log(err)
+//         console.log('custom error')
+//     }finally{
+//         console.log('process completed successfully')
+//     }
+// }
+
+// waitFetch(link)
+
+async function randFunc(){
+    const response = fetch('https://apis.scrimba.com/jsonplaceholder/posts')
+    console.log(response)
+    setInterval(console.log(response), 6000)
+
 }
 
-waitFetch(link)
+randFunc()
