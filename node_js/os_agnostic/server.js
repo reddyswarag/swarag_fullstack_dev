@@ -16,7 +16,9 @@ const server = http.createServer(async (req, res) => {
     console.log(__dirname)
     if(req.url.startsWith('/api')){
 
-        if(req.method == 'GET'){
+        if(req.url === '/api/news'){
+            return handleNews(req, res)
+        }else if(req.method === 'GET'){
             handleGet(res)
 
         }else if(req.method === 'POST'){
@@ -26,9 +28,6 @@ const server = http.createServer(async (req, res) => {
     }else if(!req.url.startsWith('/api')){
 
         return await serveStatic(__dirname, res, req)  
-
-    }else if(req.url === '/api/news'){
-        handleNews(__dirname,req, res)
 
     }else{
 
