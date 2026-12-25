@@ -5,6 +5,7 @@ import {handleGet, handlePost} from './handlers/routeHandlers.js'
 const PORT = 8000
 
 
+
 /*
 Challenge 1:
 1. Get the name of the directory holding this server.js file and store it to a const ‘__dirname’.

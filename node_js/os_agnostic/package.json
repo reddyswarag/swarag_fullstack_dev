@@ -26,5 +26,8 @@
   "scripts": {
     "test": "node -e \"console.log('current working directory is : ',process.cwd())\"",
     "start": "node server.js"
+  },
+  "dependencies": {
+    "sanitize-html": "^2.19.0"
   }
 }

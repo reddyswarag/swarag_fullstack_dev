@@ -7,6 +7,7 @@ async function getData(){
         console.log('__dirname : ',__dirname)
         const dataPath = path.join(__dirname, '../data', 'data.json')
         const data = JSON.parse(await fs.readFile(dataPath))
+        console.log(data)
         return data
     }catch(err){
         console.log(err)
