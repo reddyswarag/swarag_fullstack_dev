@@ -31,3 +31,18 @@ export async function handlePost(req, res){
         jsonResponse(res, 'application/json', 400,JSON.stringify(err) )
     }
 }
+
+
+// NEWS function for implementing continious news update for users in the news section for every 3 seconds
+
+export async function handleNews(dirName,req,res){
+    dirName = import.meta.dirname
+    const filePath = path.join(dirName, "../data", "stories.js")
+    const storiesData = await fs.readFile(filePath)
+    setInterval(()=>{
+        let randomIdx = (Math.random() * storiesData.length)
+        let currNews = storiesData[randomIdx]
+        
+    })
+    
+}
