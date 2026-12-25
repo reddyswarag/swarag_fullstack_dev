@@ -37,5 +37,23 @@
     "timeStamp": "12 December 1212 at 00:12",
     "text": "this is a paragraph\n<b>this is bold text</b>\n this is a button",
     "title": "html sanitize"
+  },
+  {
+    "location": "TEST EVENT EMITTER",
+    "timeStamp": "12 December 1212 at 12:12",
+    "text": "TEST EVENT EMITTER",
+    "title": "TEST EVENT EMITTER"
+  },
+  {
+    "location": "eventEmitter.on('sightingEvents')",
+    "timeStamp": "12 December 1221 at 12:12",
+    "text": "eventEmitter.on('sightingEvents')",
+    "title": "eventEmitter.on('sightingEvents')"
+  },
+  {
+    "location": "eventEmitter.on('sightingEvents')",
+    "timeStamp": "12 December 1212 at 00:12",
+    "text": "eventEmitter.on('sightingEvents')",
+    "title": "eventEmitter.on('sightingEvents')"
   }
 ]
