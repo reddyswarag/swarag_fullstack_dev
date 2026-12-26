@@ -31,16 +31,36 @@
 --     ORDER BY condition DESC, price;
 
 
-LIMIT
+-- LIMIT
 
-SELECT * FROM cars
-    ORDER BY price DESC
-    LIMIT 1;
+-- SELECT * FROM cars
+--     ORDER BY price DESC
+--     LIMIT 1;
 
-SELECT * FROM cars
-    WHERE color LIKE '%red%'
-    AND sold IS FALSE
-    ORDER BY price
-    LIMIT 5;
+-- SELECT * FROM cars
+--     WHERE color LIKE '%red%'
+--     AND sold IS FALSE
+--     ORDER BY price
+--     LIMIT 5;
 
+Aggregators
+
+SELECT COUNT(*) FROM cars
+    WHERE sold IS TRUE;
+
+SELECT COUNT(*) FROM cars
+    WHERE sold IS FALSE;
+
+SELECT MAX(price) AS max_price FROM cars
+    WHERE sold IS TRUE;
+
+SELECT AVG(price) AS avgPrice_bentley FROM cars
+    WHERE brand = 'Bentley';
+
+SELECT 
+    CEIL(AVG(price)) AS avg,
+    MAX(price), 
+    MIN(price)  
+FROM cars
+    WHERE sold IS TRUE;
 
