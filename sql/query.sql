@@ -23,9 +23,24 @@
 
 -- ORDER BY
 
+-- SELECT * FROM cars
+--     WHERE (
+--         condition != 5
+--         AND sold IS FALSE
+--     ) 
+--     ORDER BY condition DESC, price;
+
+
+LIMIT
+
 SELECT * FROM cars
-    WHERE (
-        condition != 5
-        AND sold IS FALSE
-    ) 
-    ORDER BY condition DESC, price;
+    ORDER BY price DESC
+    LIMIT 1;
+
+SELECT * FROM cars
+    WHERE color LIKE '%red%'
+    AND sold IS FALSE
+    ORDER BY price
+    LIMIT 5;
+
+
