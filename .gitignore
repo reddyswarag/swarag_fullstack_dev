@@ -1,1 +1,15 @@
 .DS_Store
+
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.npmrc
+*.db
+*.sqlite
+*.sqlite3
+*.log
+dist/
+build/
