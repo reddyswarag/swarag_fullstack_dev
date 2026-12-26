@@ -79,8 +79,29 @@
 
 -- HAVING 
 
-SELECT year, count(year) AS car_count,MAX(price), MIN(price) FROM cars
-    WHERE sold IS TRUE
-    GROUP BY year
-    HAVING count(year)>1
-    ORDER BY car_count;
+-- SELECT year, count(year) AS car_count,MAX(price), MIN(price) FROM cars
+--     WHERE sold IS TRUE
+--     GROUP BY year
+--     HAVING count(year)>1
+--     ORDER BY car_count;
+
+
+
+-- SELECT * FROM cars
+--     WHERE sold IS FALSE
+--     ORDER BY year
+--     LIMIT 5;
+
+
+-- SELECT color, count(color) FROM cars
+--     WHERE sold IS FALSE
+--     GROUP BY color
+--     HAVING count(color) > 2
+--     ORDER BY count(color) DESC;
+
+-- SELECT * FROM cars;
+
+UPDATE cars 
+    SET condition = 1
+    WHERE brand = 'Porsche'
+    RETURNING *;
