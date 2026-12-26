@@ -43,24 +43,44 @@
 --     ORDER BY price
 --     LIMIT 5;
 
-Aggregators
+-- Aggregators
 
-SELECT COUNT(*) FROM cars
-    WHERE sold IS TRUE;
+-- SELECT COUNT(*) FROM cars
+--     WHERE sold IS TRUE;
 
-SELECT COUNT(*) FROM cars
-    WHERE sold IS FALSE;
+-- SELECT COUNT(*) FROM cars
+--     WHERE sold IS FALSE;
 
-SELECT MAX(price) AS max_price FROM cars
-    WHERE sold IS TRUE;
+-- SELECT MAX(price) AS max_price FROM cars
+--     WHERE sold IS TRUE;
 
-SELECT AVG(price) AS avgPrice_bentley FROM cars
-    WHERE brand = 'Bentley';
+-- SELECT AVG(price) AS avgPrice_bentley FROM cars
+--     WHERE brand = 'Bentley';
 
-SELECT 
-    CEIL(AVG(price)) AS avg,
-    MAX(price), 
-    MIN(price)  
-FROM cars
-    WHERE sold IS TRUE;
+-- SELECT 
+--     CEIL(AVG(price)) AS avg,
+--     MAX(price), 
+--     MIN(price)  
+-- FROM cars
+--     WHERE sold IS TRUE;
 
+-- GROUP BY 
+
+-- SELECT brand, count(brand) AS brand_count FROM cars
+--     GROUP BY brand;
+
+-- SELECT condition, count(condition) AS condition_count FROM cars
+--     GROUP BY condition;
+
+-- SELECT brand, count(brand),CEIL(AVG(price)) AS AVG FROM cars
+--     WHERE sold IS FALSE
+--     GROUP BY brand;
+
+
+-- HAVING 
+
+SELECT year, count(year) AS car_count,MAX(price), MIN(price) FROM cars
+    WHERE sold IS TRUE
+    GROUP BY year
+    HAVING count(year)>1
+    ORDER BY car_count;
