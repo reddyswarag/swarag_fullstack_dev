@@ -1,4 +1,20 @@
+-- SELECT * FROM cars
+--     WHERE ( 
+--         brand NOT IN ('Ford', 'Triumph', 'Chevrolet', 'Dodge') 
+--         OR price < 50000)
+--         AND sold IS FALSE;
+
+
+-- SELECT * FROM cars
+--     WHERE color NOT IN ('red', 'blue', 'white')
+--     AND brand NOT IN ('Aston Martin', 'Bentley', 'Jaguar')
+--     AND sold IS FALSE;
+
 SELECT * FROM cars
-    WHERE (year IN (1961, 1963, 1965, 1967, 1969)
-    AND condition >= 3)
-    AND sold IS FALSE;
+    WHERE ((
+        brand = 'Dodge'
+        AND year BETWEEN 1960 AND 1969)
+    OR (
+        brand IN ('Ford', 'Triumph')
+        AND year BETWEEN 1970 AND 1979
+    )) AND sold IS FALSE;
