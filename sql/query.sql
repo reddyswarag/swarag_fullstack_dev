@@ -101,7 +101,19 @@
 
 -- SELECT * FROM cars;
 
-UPDATE cars 
-    SET condition = 1
-    WHERE brand = 'Porsche'
-    RETURNING *;
+-- SELECT * FROM cars
+--     WHERE price < 20000
+--     ORDER BY price DESC;
+
+
+-- UPDATE and SET key words
+
+-- UPDATE cars SET 
+--     condition = 1, price = 10000
+-- WHERE brand = 'Porsche';
+
+
+-- DELETE and FROM 
+
+DELETE FROM cars
+    WHERE sold IS TRUE;
