@@ -7,21 +7,24 @@ export default function App() {
      * Don't forget to replace the hard-coded "0" with your new state
      */
     
-    const [currState, setcurrState] = React.useState(0)
+    const [currState, setCurrState] = React.useState(false)
 
-    function handlePlusClick(){
-        setcurrState(currState+1)
+    function flipState(){
+        if(currState){
+            setCurrState(false)
+        }else{
+            setCurrState(true)
+        }
     }
-    function handleMinusClick(){
-        setcurrState((curr)=>curr-1)
-    }
+
+    
+    
     return (
         <main className="container">
-            <h1>How many times will Bob say "state" in this section?</h1>
+            <h1>Do I feel like going out?</h1>
             <div className="counter">
-                <button className="minus"onClick = {handleMinusClick} aria-label="Decrease count">–</button>
-                <h2 className="count" >{currState}</h2>
-                <button className="plus" onClick = {handlePlusClick} aria-label="Increase count">+</button>
+                <button  aria-label="Decrease count"onClick={flipState}>–</button>
+                <h2 className="count"  >{currState? 'yes':'no'}</h2>
             </div>
         </main>
     )
