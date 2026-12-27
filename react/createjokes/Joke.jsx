@@ -3,8 +3,8 @@ export default function Joke(props){
         return(
             <>
                 <div className ='joke'>
-                    <p class = 'setup'>{props.setup}</p>       
-                    <p class = 'puchline'>{props.punchline}</p>
+                    <p className = 'setup'>{props.setup}</p>       
+                    <p className = 'puchline'>{props.punchline}</p>
                     <hr/>
                 </div>  
             </>
@@ -13,7 +13,7 @@ export default function Joke(props){
         return(
         <>
             <div className ='joke'>
-                <p class = 'puchline'>{props.punchline}</p>
+                <p className = 'puchline'>{props.punchline}</p>
                 <hr/>
             </div>  
         </>
