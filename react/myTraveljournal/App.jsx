@@ -7,9 +7,15 @@ export default function App(){
     return(
         <>
             <body>
-                <Header/>
-                <Entry/>
-                <footer>@copyrights reserved by {name} and on {new Date().getFullYear()}</footer>
+                <div className = 'header-div'>
+                    <Header/>
+                </div>
+                <div class = "blocks">
+                    <Entry/>
+                </div>
+                <div className = 'copyrights'>
+                    <footer>@copyrights reserved by {name} and on {new Date().getFullYear()}</footer>
+                </div>
             </body>
         </>
     )
