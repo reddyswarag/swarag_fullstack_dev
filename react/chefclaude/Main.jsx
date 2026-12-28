@@ -1,37 +1,36 @@
-import React from 'react'
-export default function Main(){
-    
+import IngredientsList from "./IngredientsList"
+import ClaudeRecipe from './ClaudeRecipe'
+import React from "react"
 
-    const defaultIngredients = []
-    
-    const [currIngredients, setCurrentIngredients] = React.useState([])
+export default function Main() {
 
-    function handleSubmit(formData){
-        if(formData.get('unemployed')){
-            console.log('unemployed')
-        }else{
-            console.log('employed')
-        }
-        setCurrentIngredients((currIngredients)=>{
-            return [...currIngredients, formData.get('ingredient')?<li>{formData.get('ingredient')}</li>:null]
+    const [ingredients, setIngredients] = React.useState([])
+    const [shownState, setShownState] = React.useState(false)
+
+    function addIngredient(formData) {
+        const newIngredient = formData.get("ingredient")
+        setIngredients(prevIngredients => [...prevIngredients, newIngredient])
+    }
+    
+    const ingredientsListItems = ingredients.map(ingredient => (
+        <li key={ingredient}>{ingredient}</li>
+    ))
+    
+    
+    function flipShown(){
+        setShownState((prevShownState)=>{
+            return !prevShownState
         })
     }
-    return(
-        <main className = "main">
-            <form className = 'input-div' action={handleSubmit} >
-                <input className='input-text input-el' type="text" name = "ingredient" placeholder = 'e.g. oregano'></input>
-                <button className='input-button input-el'>+ Add ingredient</button>
-                <fieldset name = 'status' className = 'employmentStatus'>
-                    <label id = 'employmentStatusUn'>unemployed</label>
-                    <input id = 'employmentStatusUn'type='radio' name = 'unemployed'></input>
-                    <label id = 'employmentStatusEm'>emplyed</label>
-                    <input id = 'employmentStatusEm'type='radio' name = 'employed'></input>
-                </fieldset>
-            </form>
-            
-            <ul>
-                {currIngredients}
-            </ul>
+
+    return (
+        <main>
+            <IngredientsList
+                addIngredient = {addIngredient}
+                ingredientList = {ingredientsListItems}
+                flipShown = {flipShown}
+            />
+            {shownState? <ClaudeRecipe/>:null}
         </main>
     )
 }

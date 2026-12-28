@@ -1,10 +1,10 @@
-export default function Header(){
-    return(
-        <>
-            <header>
-                <img src = './images/chef-claude-icon.png' className = 'header-logo header-el'/>
-                <h1 className = 'header-title header-el'>ChefClaude</h1>
-            </header>
-        </>
+import chefClaudeLogo from "./images/chef-claude-icon.png"
+
+export default function Header() {
+    return (
+        <header>
+            <img src={chefClaudeLogo}/>
+            <h1>Chef Claude</h1>
+        </header>
     )
 }
