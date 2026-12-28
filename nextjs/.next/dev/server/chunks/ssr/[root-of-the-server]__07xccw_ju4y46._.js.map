@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///Users/swaragreddy/Desktop/FULL_STACK/freecodecamp_fullstack/nextjs/app/about/page.tsx"],"sourcesContent":["import {JSX} from 'react'\nexport default function aboutPage():JSX.Element{\n    return (\n        <>\n            <h1>This is an about page and im building a next js app</h1>\n        </>\n    )\n}"],"names":["aboutPage"],"mappings":";;;;;;AACe,SAASA;IACpB,qBACI;kBACI,cAAA,8OAAC;sBAAG;;;;;;;;;;;AAGhB"}}]
+}
