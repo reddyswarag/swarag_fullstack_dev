@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///Users/swaragreddy/Desktop/FULL_STACK/freecodecamp_fullstack/nextjs/app/page.tsx"],"sourcesContent":["export default function Page(){\n    return<p>Hello Next Js!</p>\n}"],"names":["Page"],"mappings":";;;;;;AAAe,SAASA;IACpB,qBAAM,8OAAC;kBAAE;;;;;;AACb"}}]
+}

@@ -1,11 +1,13 @@
 import IngredientsList from "./IngredientsList"
 import ClaudeRecipe from './ClaudeRecipe'
 import React from "react"
+import callAiModel from './callAiModel'
+
 
 export default function Main() {
 
     const [ingredients, setIngredients] = React.useState([])
-    const [shownState, setShownState] = React.useState(false)
+    const [aiResult, setAiResult] = React.useState("")
 
     function addIngredient(formData) {
         const newIngredient = formData.get("ingredient")
@@ -16,21 +18,27 @@ export default function Main() {
         <li key={ingredient}>{ingredient}</li>
     ))
     
-    
-    function flipShown(){
-        setShownState((prevShownState)=>{
-            return !prevShownState
-        })
+    React.useEffect(()=>{
+        (domEl.current && domEl!=null)?domEl.current.scrollIntoView({behavior:"smooth"}):null
+    },[aiResult.length])
+    async function printResult(aiIngredients){
+        const result = await callAiModel(aiIngredients)
+        console.log(result)
+        setAiResult(result)
     }
-
+    const domEl = React.useRef(null)
+    console.log(domEl)
     return (
         <main>
             <IngredientsList
+                ref = {domEl}
                 addIngredient = {addIngredient}
-                ingredientList = {ingredientsListItems}
-                flipShown = {flipShown}
+                ingredientListItems = {ingredientsListItems}
+                printResult = {printResult}
+                ingredients = {ingredients}
+
             />
-            {shownState? <ClaudeRecipe/>:null}
+            {aiResult && <ClaudeRecipe recipe = {aiResult}/>}
         </main>
     )
 }

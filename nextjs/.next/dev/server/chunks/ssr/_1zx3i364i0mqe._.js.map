@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///Users/swaragreddy/Desktop/FULL_STACK/freecodecamp_fullstack/nextjs/app/layout.jsx"],"sourcesContent":["import Page from './page'\nexport default function RootLayout({Children}){\n  return (\n    <html lang = 'en'>\n      <body>{Children}</body>\n    </html>\n  )\n}"],"names":["RootLayout","Children","lang"],"mappings":";;;;;AAAA;;;AACe,SAASA,WAAW,EAACC,QAAQ,EAAC;IAC3C,qBACE,8OAAC;QAAKC,MAAO;kBACX,cAAA,8OAAC;sBAAMD;;;;;;;;;;;AAGb"}},
+    {"offset": {"line": 30, "column": 0}, "map": {"version":3,"sources":["file:///Users/swaragreddy/Desktop/FULL_STACK/freecodecamp_fullstack/nextjs/app/page.jsx"],"sourcesContent":["export default function Page(){\n    return(\n        <h1>Hello Next Js!</h1>\n    )\n}"],"names":["Page"],"mappings":";;;;;;AAAe,SAASA;IACpB,qBACI,8OAAC;kBAAG;;;;;;AAEZ"}},
+    {"offset": {"line": 48, "column": 0}, "map": {"version":3,"sources":["file:///Users/swaragreddy/Desktop/FULL_STACK/freecodecamp_fullstack/nextjs/node_modules/next/src/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-rsc']!.ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":"AAAAA,OAAOC,OAAO,GACZC,QAAQ,4HACRC,QAAQ,CAAC,YAAY,CAAEC,kBAAkB","ignoreList":[0]}}]
+}

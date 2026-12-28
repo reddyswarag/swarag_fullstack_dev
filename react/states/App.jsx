@@ -29,18 +29,21 @@ export default function App() {
     //     </main>
     // )
 
-    const currArr = ['-y-','-y-','-y-','-y-']
-    const [myFavThings, setMyFavThings] = React.useState(currArr)
+    let currArr = ['-y-','-y-','-y-','-y-']
+    // const [myFavThings, setMyFavThings] = React.useState(currArr)
 
     
     function addFavThing(){
-        setMyFavThings([...myFavThings, '-y-'])
+        // setMyFavThings([...myFavThings, '-y-'])
+        currArr.push('-y-')
+        console.log(currArr)
     }
+    
 
     return(
         <>
             <h1>add a -y- to the -y-y-y-y-</h1>
-            <p>result is {myFavThings}</p>
+            <p>result is {currArr}</p>
             <button onClick = {addFavThing}>click here</button>
         </>
     )
